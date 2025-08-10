@@ -1,0 +1,15 @@
+Sección,asd
+Creada,2025-08-10T02:36:14.627Z
+
+Fecha,Cliente,Reto,Elección,Apuesta (PEN),Rate (Cuota),Resultado,Pago Cliente (PEN),Ganancia Casa (PEN)
+"9/08/25, 9:39 p. m.",Apuesta # 1,asd,GANADA,100.00,1.50,PERDIDA,0.00,100.00
+"9/08/25, 9:40 p. m.",Apuesta # 2,asd,PERDIDA,50.00,2.00,GANADA,100.00,-50.00
+"9/08/25, 9:40 p. m.",Apuesta # 3,asd,GANADA,10.00,1.50,PERDIDA,0.00,10.00
+
+Resumen de la sección
+Métrica,Valor (PEN)
+Total Apuestas,160.00
+Pagado a Clientes,100.00
+Ganancia Neta,60.00
+Casa Ganó,110.00
+Casa Perdió,50.00

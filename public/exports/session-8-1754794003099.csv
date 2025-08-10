@@ -1,0 +1,14 @@
+Sección,123
+Creada,"9/08/25, 9:41 p. m."
+
+Fecha,Cliente,Reto,Elección,Apuesta (PEN),Rate (Cuota),Resultado,Pago Cliente (PEN),Ganancia Casa (PEN)
+"9/08/25, 9:45 p. m.",Apuesta # 1,123,GANADA,200.00,1.50,PERDIDA,0.00,200.00
+"9/08/25, 9:46 p. m.",Apuesta # 2,123,PERDIDA,10.00,2.00,GANADA,20.00,-10.00
+
+Resumen de la sección
+Métrica,Valor (PEN)
+Total Apuestas,210.00
+Pagado a Clientes,20.00
+Ganancia Neta,190.00
+Casa Ganó,200.00
+Casa Perdió,10.00

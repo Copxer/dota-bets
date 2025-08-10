@@ -1,0 +1,51 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+enum Resultado {
+  PENDIENTE
+  GANADA
+  PERDIDA
+}
+
+enum Eleccion {
+  GANADA
+  PERDIDA
+}
+
+enum RetoEstado {
+  PENDIENTE
+  GANADO
+  PERDIDO
+}
+
+model BetSession {
+  id        Int        @id @default(autoincrement())
+  name      String
+  isActive  Boolean    @default(true)
+  createdAt DateTime   @default(now())
+  closedAt  DateTime?
+  estado    RetoEstado @default(PENDIENTE) // <-- NUEVO
+  bets      Bet[]
+}
+
+model Bet {
+  id        Int        @id @default(autoincrement())
+  fecha     DateTime   @default(now())
+  cliente   String
+  reto      String
+  apuesta   Float
+  rate      Float
+  eleccion  Eleccion?
+  resultado Resultado  @default(PENDIENTE)
+  sessionId Int?
+  session   BetSession? @relation(fields: [sessionId], references: [id])
+
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}

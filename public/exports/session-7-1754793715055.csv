@@ -1,0 +1,13 @@
+Sección,Apuesta ganar 25min
+Creada,2025-08-10T02:41:03.514Z
+
+Fecha,Cliente,Reto,Elección,Apuesta (PEN),Rate (Cuota),Resultado,Pago Cliente (PEN),Ganancia Casa (PEN)
+2025-08-10T02:41:44.444Z,Apuesta # 1,Apuesta ganar 25min,GANADA,10.00,2.00,GANADA,20.00,-10.00
+
+Resumen de la sección
+Métrica,Valor (PEN)
+Total Apuestas,10.00
+Pagado a Clientes,20.00
+Ganancia Neta,-10.00
+Casa Ganó,0.00
+Casa Perdió,10.00

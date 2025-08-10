@@ -1,0 +1,16 @@
+Sección,Ganar con dos feeder
+Creada,"9/08/25, 9:46 p. m."
+
+Fecha,Cliente,Reto,Elección,Apuesta (PEN),Rate (Cuota),Resultado,Pago Cliente (PEN),Ganancia Casa (PEN)
+"9/08/25, 9:49 p. m.",Apuesta # 1,Ganar con dos feeder,GANADA,50.00,1.50,GANADA,75.00,-25.00
+"9/08/25, 9:49 p. m.",Apuesta # 2,Ganar con dos feeder,PERDIDA,20.00,1.50,PERDIDA,0.00,20.00
+"9/08/25, 9:49 p. m.",Apuesta # 3,Ganar con dos feeder,GANADA,15.00,1.50,GANADA,22.50,-7.50
+"9/08/25, 9:49 p. m.",Apuesta # 4,Ganar con dos feeder,PERDIDA,200.00,1.30,PERDIDA,0.00,200.00
+
+Resumen de la sección
+Métrica,Valor (PEN)
+Total Apuestas,285.00
+Pagado a Clientes,97.50
+Ganancia Neta,187.50
+Casa Ganó,220.00
+Casa Perdió,32.50
